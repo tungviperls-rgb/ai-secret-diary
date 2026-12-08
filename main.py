@@ -24,10 +24,6 @@ def main() -> None:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY + "\n")
-    # Local check copy next to the script; the grader reads /output/entry.txt.
-    with open(os.path.join(os.path.dirname(__file__), "entry.txt"),
-              "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
     print(ENTRY)
 
 
